@@ -1,0 +1,9 @@
+{
+	"id": "TouhouSandboxPerfFix",
+	"name": "幻想乡沙盒 性能优化 (Touhou-Sandbox-PerfFix)",
+	"version": "1.0.0",
+	"author": "yotsuki233",
+	"description": "针对《幻想乡沙盒 / Touhou Sandbox》移动端与高分屏设备（特别是横屏平板）的零侵入 UI 性能优化：修复无内置字体回退、高分屏 2.5x+ 超采样断崖、设置面板全毁重建与存档打开时同步 GPU 截屏卡顿，支持纯净原版与内置绘卷美化双模式，具备跨版本自动降级保护。",
+	"game_version": "1.2.4+",
+	"dependencies": []
+}
